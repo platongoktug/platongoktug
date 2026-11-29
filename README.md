@@ -36,6 +36,14 @@ diller:     [Türkçe, İngilizce (B1)]
 | IBM | IT Temelleri |
 | BTK Akademi | Sözleşme Hukuku |
 
+### 🐍 Katkı grafiği
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platongoktug/platongoktug/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platongoktug/platongoktug/output/snake.svg">
+  <img alt="GitHub katkılarını yiyen yılan animasyonu" src="https://raw.githubusercontent.com/platongoktug/platongoktug/output/snake.svg">
+</picture>
+
 <details>
 <summary><b>🇬🇧 English</b></summary>
 
