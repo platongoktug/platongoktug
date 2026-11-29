@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Durum-Yeni%20f%C4%B1rsatlara%20a%C3%A7%C4%B1k-3ddc84?style=flat-square&labelColor=0b0f0d" alt="Durum: Yeni fırsatlara açık">
 </p>
 
-### 👋 Merhaba
+###  Merhaba,
 
 İşletme son sınıf öğrencisiyim. **Finans, operasyon ve dijitalleşmenin** kesiştiği yerde çalışıyorum; boş zamanlarımda iş süreçlerini **otomasyon, yazılım ve yapay zekâ** araçlarıyla daha verimli hâle getiren projeler geliştiriyorum.
 
