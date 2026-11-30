@@ -29,14 +29,14 @@ languages:   [Turkish (native), English (B1)]
 
 ### 📜 Certificates
 
-| Issuer | Course | Completed | Credential |
-| :-- | :-- | :-- | :-- |
-| Google | Technical Support Fundamentals | Aug 2024 | [Verify ↗](https://www.coursera.org/account/accomplishments/verify/CIC3DZSN55KZ) |
-| Google | The Bits and Bytes of Computer Networking | Aug 2024 | [Verify ↗](https://www.coursera.org/account/accomplishments/verify/XTHD2I4IKD0Y) |
-| Google | Operating Systems and You: Becoming a Power User | Aug 2024 | [Verify ↗](https://www.coursera.org/account/accomplishments/verify/W1IC0AYBDHHN) |
-| Microsoft | Introduction to Computers and Operating Systems and Security | Aug 2024 | [Verify ↗](https://www.coursera.org/account/accomplishments/verify/G213QM3S2ZEO) |
-| IBM | Operating Systems: Overview, Administration, and Security | Aug 2024 | [Verify ↗](https://www.coursera.org/account/accomplishments/verify/1PGTKR45DPO5) |
-| BTK Akademi | Contract Management Law *(Sözleşme Yönetimi Hukuku)* | Aug 2024 | — |
+| Issuer | Course | Credential |
+| :-- | :-- | :-- |
+| Google | Technical Support Fundamentals | [Verify ↗](https://www.coursera.org/account/accomplishments/verify/CIC3DZSN55KZ) |
+| Google | The Bits and Bytes of Computer Networking | [Verify ↗](https://www.coursera.org/account/accomplishments/verify/XTHD2I4IKD0Y) |
+| Google | Operating Systems and You: Becoming a Power User | [Verify ↗](https://www.coursera.org/account/accomplishments/verify/W1IC0AYBDHHN) |
+| Microsoft | Introduction to Computers and Operating Systems and Security | [Verify ↗](https://www.coursera.org/account/accomplishments/verify/G213QM3S2ZEO) |
+| IBM | Operating Systems: Overview, Administration, and Security | [Verify ↗](https://www.coursera.org/account/accomplishments/verify/1PGTKR45DPO5) |
+| BTK Akademi | Contract Management Law *(Sözleşme Yönetimi Hukuku)* | — |
 
 ### 🐍 Contribution graph
 
