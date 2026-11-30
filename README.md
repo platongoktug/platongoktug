@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Status-Open%20to%20opportunities-3ddc84?style=flat-square&labelColor=0b0f0d" alt="Status: Open to opportunities">
 </p>
 
-### 👋 Hi there
+### Hi there,
 
 I'm a senior **Business Administration** student working where **finance, operations and digitalization** meet. In my spare time I build projects that make business processes more efficient with **automation, software and AI tools**.
 
@@ -29,12 +29,14 @@ languages:   [Turkish (native), English (B1)]
 
 ### 📜 Certificates
 
-| Issuer | Certificate |
-| :-- | :-- |
-| Google | IT Support Fundamentals |
-| Microsoft | IT Fundamentals |
-| IBM | IT Fundamentals |
-| BTK Akademi | Contract Law |
+| Issuer | Course | Completed | Credential |
+| :-- | :-- | :-- | :-- |
+| Google | Technical Support Fundamentals | Aug 2024 | [Verify ↗](https://www.coursera.org/account/accomplishments/verify/CIC3DZSN55KZ) |
+| Google | The Bits and Bytes of Computer Networking | Aug 2024 | [Verify ↗](https://www.coursera.org/account/accomplishments/verify/XTHD2I4IKD0Y) |
+| Google | Operating Systems and You: Becoming a Power User | Aug 2024 | [Verify ↗](https://www.coursera.org/account/accomplishments/verify/W1IC0AYBDHHN) |
+| Microsoft | Introduction to Computers and Operating Systems and Security | Aug 2024 | [Verify ↗](https://www.coursera.org/account/accomplishments/verify/G213QM3S2ZEO) |
+| IBM | Operating Systems: Overview, Administration, and Security | Aug 2024 | [Verify ↗](https://www.coursera.org/account/accomplishments/verify/1PGTKR45DPO5) |
+| BTK Akademi | Contract Management Law *(Sözleşme Yönetimi Hukuku)* | Aug 2024 | — |
 
 ### 🐍 Contribution graph
 
