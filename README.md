@@ -19,6 +19,23 @@ focus:       [process automation, digital tools for small businesses, data & rep
 languages:   [Turkish (native), English (B1)]
 ```
 
+### 🚀 Featured projects
+
+<a href="https://github.com/platongoktug/stock-snapshot-skill">
+  <img src="assets/stock-snapshot.png" alt="Stock Snapshot report: fundamentals score box and charts for THYAO" width="100%">
+</a>
+
+**[Stock Snapshot: BIST + US](https://github.com/platongoktug/stock-snapshot-skill)** · Python, no dependencies<br>
+One-click desktop app, CLI and AI-agent skill that turns a ticker into a sourced, rule-based report:
+7 public data sources (TradingView, Yahoo Finance, İş Yatırım, KAP, SEC EDGAR, TCMB EVDS, FRED),
+quarterly figures derived under Turkish inflation accounting (TMS 29), index screens, change tracking,
+charts and a Turkish/English report. 47 offline tests run on Windows, macOS and Linux.
+Built to explain data, deliberately not to give investment advice.
+
+**[BIST AI → Notion automation](https://github.com/platongoktug/bist-ai-notion-automation)** · n8n, Docker, Ollama (Qwen), Notion<br>
+Where it started: self-hosted n8n workflows that pull BIST market and news data, let a local LLM
+write a cautious commentary and file everything into Notion.
+
 ### 🧰 Toolbox
 
 <p>
@@ -55,6 +72,7 @@ languages:   [Turkish (native), English (B1)]
 
 - 🎓 İşletme (Lisans) · Muğla Sıtkı Koçman Üniversitesi · 2027
 - 💼 Bankacılık (finans & operasyon), kamu (hukuk işleri) ve turizm (saha operasyonu) deneyimi
+- 🚀 Öne çıkan proje: [Hisse Özeti](https://github.com/platongoktug/stock-snapshot-skill) — BIST ve ABD hisseleri için 7 açık kaynaktan veri toplayan, tek tıkla açılan, tavsiye vermeyen kural tabanlı rapor uygulaması
 - 🌐 [platongoktug.github.io](https://platongoktug.github.io)
 
 </details>
