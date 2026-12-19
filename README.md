@@ -21,6 +21,18 @@ languages:   [Turkish (native), English (B1)]
 
 ### 🚀 Featured projects
 
+<a href="https://github.com/platongoktug/mercuryward">
+  <img src="assets/mercury-ward.jpg" alt="Mercury Ward: the free website check form" width="100%">
+</a>
+
+**[Mercury Ward](https://github.com/platongoktug/mercuryward)** · Python, Django, Celery, Docker · [live ↗](https://app.mercuryward.co.uk/check/)<br>
+Open-source (MIT) security and privacy checker for small businesses, built in a two-person team at
+Iceberg Digital's Iceberg X initiative, where I led the project. It looks at a website from the outside,
+never attacks it, and explains each finding in plain English: what we found, what it means and who
+should fix it. The free check runs live: web form, e-mail confirmation, passive checks, and two PDF
+reports (one for the owner, one for the web developer). 1,400+ offline tests, UK GDPR checks,
+secrets and personal data masked before anything is stored.
+
 <a href="https://github.com/platongoktug/stock-snapshot-skill">
   <img src="assets/stock-snapshot.png" alt="Stock Snapshot report: fundamentals score box and charts for THYAO" width="100%">
 </a>
@@ -72,6 +84,7 @@ write a cautious commentary and file everything into Notion.
 
 - 🎓 İşletme (Lisans) · Muğla Sıtkı Koçman Üniversitesi · 2027
 - 💼 Bankacılık (finans & operasyon), kamu (hukuk işleri) ve turizm (saha operasyonu) deneyimi
+- 🛡️ Takım projesi: [Mercury Ward](https://github.com/platongoktug/mercuryward) — küçük işletmelerin web sitesini dışarıdan, zarar vermeden kontrol edip sonucu sade dille anlatan açık kaynak güvenlik ve gizlilik platformu (Iceberg X, proje lideri) · [canlı ↗](https://app.mercuryward.co.uk/check/)
 - 🚀 Öne çıkan proje: [Hisse Özeti](https://github.com/platongoktug/stock-snapshot-skill) — BIST ve ABD hisseleri için 7 açık kaynaktan veri toplayan, tek tıkla açılan, tavsiye vermeyen kural tabanlı rapor uygulaması
 - 🌐 [platongoktug.github.io](https://platongoktug.github.io)
 
